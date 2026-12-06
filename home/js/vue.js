@@ -8,7 +8,7 @@
   
   app.mount('#app')
 
-  const pic = Vue.createPic({
+  const pic = Vue.createApp({
    data() {
     return {
       manyFoods: [

@@ -12,13 +12,13 @@
    data() {
     return {
       manyFoods: [
-        {name: 'Burrito', url: 'img_burrito.svg'},
-        {name: 'Salad', url: 'img_salad.svg'},
-        {name: 'Cake', url: 'img_cake.svg'},
-        {name: 'Soup', url: 'img_soup.svg'},
-        {name: 'Fish', url: 'img_fish.svg'},
-        {name: 'Pizza', url: 'img_pizza.svg'},
-        {name: 'Rice', url: 'img_rice.svg'}
+        {name: 'Burrito', url: 'https://i.redd.it/ytuu8rdww62a1.png'},
+        {name: 'Salad', url: 'https://i.redd.it/ytuu8rdww62a1.png'},
+        {name: 'Cake', url: 'https://i.redd.it/ytuu8rdww62a1.png'},
+        {name: 'Soup', url: 'https://i.redd.it/ytuu8rdww62a1.png'},
+        {name: 'Fish', url: 'https://i.redd.it/ytuu8rdww62a1.png'},
+        {name: 'Pizza', url: 'https://i.redd.it/ytuu8rdww62a1.png'},
+        {name: 'Rice', url: 'https://i.redd.it/ytuu8rdww62a1.png'}
       ]
     }
    }

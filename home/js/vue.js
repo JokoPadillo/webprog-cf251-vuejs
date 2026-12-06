@@ -12,7 +12,7 @@
    data() {
     return {
       manyFoods: [
-        {name: 'Burrito', url: 'https://i.redd.it/ytuu8rdww62a1.png'},
+        {name: 'Burrito', url: 'https://i.pinimg.com/736x/91/b6/37/91b637bf55ae4be22c4bc8ecb19a7f79.jpg'},
         {name: 'Salad', url: 'https://i.redd.it/ytuu8rdww62a1.png'},
         {name: 'Cake', url: 'https://i.redd.it/ytuu8rdww62a1.png'},
         {name: 'Soup', url: 'https://i.redd.it/ytuu8rdww62a1.png'},

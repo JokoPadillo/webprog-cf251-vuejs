@@ -24,4 +24,4 @@
    }
   })
   
-  app.mount('#pic')
+  pic.mount('#pic')

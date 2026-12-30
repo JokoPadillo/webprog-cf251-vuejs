@@ -1,6 +1,10 @@
 <template>
-  <h1>Hello Everyone WEI!</h1>
-  <h3>Added this line using Github.dev</h3>
+  <h1>Food Items</h1>
+  <food-item/>
+  <food-item2/>
 </template>
 
-<style></style>
+<script></script>
+
+<style>
+</style>

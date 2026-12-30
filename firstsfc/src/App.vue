@@ -1,5 +1,5 @@
 <template>
-  <h1>Food Item</h1>
+  <h1>My Personal Webpage</h1>
   <personal-profile/>
   <food-item/>
   <food-item2/>
